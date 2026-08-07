@@ -1,0 +1,2 @@
+Service Type: pedi, Price: 40, Worker: lisa, Appointment: False
+
