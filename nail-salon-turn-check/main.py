@@ -77,6 +77,9 @@ def create_ticket(workers):
         service_type = input("Enter service type (pedi/mani/wax) or 'done' to finish: ")
         if service_type.lower() == "done":
             break
+        if service_type.lower() not in ["pedi", "mani", "wax"]:
+            print("Invalid service type. Please try again.")
+            continue
         worker_name = input("Enter worker name: ")
         for worker in workers:
             if worker.name == worker_name.lower():
