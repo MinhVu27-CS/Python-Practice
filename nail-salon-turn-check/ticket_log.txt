@@ -1,2 +1,7 @@
 Service Type: pedi, Price: 40, Worker: lisa, Appointment: False
 
+Service Type: pedi, Price: 50, Worker: maria, Appointment: False
+Service Type: pedi, Price: 30, Worker: david, Appointment: True
+Service Type: wax, Price: 10, Worker: rosie, Appointment: False
+Service Type: mani, Price: 90, Worker: ken, Appointment: True
+
